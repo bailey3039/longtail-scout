@@ -43,5 +43,11 @@ any transaction themselves.
 - Not financial advice.
 
 ## Screenshots / demo
-[Human to add 2–4 screenshots or a GIF and the ≤3-minute demo video link
-before submission — see submission draft in the delivery package.]
+
+Demo video (≤3 minutes): https://www.youtube.com/watch?v=XW5SF7dVhB8
+
+![Demo run — due-diligence memo from bundled DEMO DATA](screenshots/01-demo-run.svg)
+
+![Risk flags with evidence figures](screenshots/02-risk-flags.svg)
+
+![How it works — Solana mint to CoinGecko onchain data to memo](screenshots/03-how-it-works.svg)

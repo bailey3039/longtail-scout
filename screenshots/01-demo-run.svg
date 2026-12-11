@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="400" viewBox="0 0 980 400">
+<style>.t{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;fill:#e6edf3} .h{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:16px;fill:#7ee787;font-weight:bold}</style>
+<rect width="980" height="400" rx="12" fill="#0d1117"/>
+<circle cx="24" cy="24" r="7" fill="#ff5f56"/><circle cx="48" cy="24" r="7" fill="#ffbd2e"/><circle cx="72" cy="24" r="7" fill="#27c93f"/>
+<text x="96" y="30" class="h">LongTail Scout — demo run (DEMO DATA)</text>
+<text x="24" y="64" class="t">$ python3 agent.py EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v</text>
+<text x="24" y="86" class="t"></text>
+<text x="24" y="108" class="t"># Token due-diligence memo: Demo Long Tail Token (DEMO)</text>
+<text x="24" y="130" class="t"></text>
+<text x="24" y="152" class="t">&gt; **DEMO DATA** — bundled fixture, not live market data. Set COINGECKO_API_KEY for live</text>
+<text x="24" y="174" class="t">CoinGecko data.</text>
+<text x="24" y="196" class="t"></text>
+<text x="24" y="218" class="t">- Solana token address: `EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v`</text>
+<text x="24" y="240" class="t">- Price (USD): 0.0042</text>
+<text x="24" y="262" class="t">- FDV (USD): 4.2e+06</text>
+<text x="24" y="284" class="t">- Market cap (USD): 3.1e+06</text>
+<text x="24" y="306" class="t">- Total reserve / liquidity (USD): 45,000</text>
+<text x="24" y="328" class="t">- 24h volume (USD): 180,000</text>
+<text x="24" y="350" class="t">- 24h price change: 62.5%</text>
+<text x="24" y="372" class="t"></text>
+</svg>

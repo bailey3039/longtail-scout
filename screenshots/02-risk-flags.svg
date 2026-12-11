@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="202" viewBox="0 0 980 202">
+<style>.t{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;fill:#e6edf3} .h{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:16px;fill:#7ee787;font-weight:bold}</style>
+<rect width="980" height="202" rx="12" fill="#0d1117"/>
+<circle cx="24" cy="24" r="7" fill="#ff5f56"/><circle cx="48" cy="24" r="7" fill="#ffbd2e"/><circle cx="72" cy="24" r="7" fill="#27c93f"/>
+<text x="96" y="30" class="h">LongTail Scout — risk flags (DEMO DATA)</text>
+<text x="24" y="64" class="t">## Risk flags (threshold rules, figures above are the evidence)</text>
+<text x="24" y="86" class="t">- FDV_LIQUIDITY_GAP: FDV is 93.3x total reserve; valuation is weakly backed by pool depth.</text>
+<text x="24" y="108" class="t">- HIGH_TURNOVER: 24h volume is 4.0x reserve; possible wash activity or fragile momentum.</text>
+<text x="24" y="130" class="t">- EXTREME_MOVE: 24h price change +62.5%; verify cause before acting.</text>
+<text x="24" y="152" class="t"></text>
+<text x="24" y="174" class="t">Data by CoinGecko API. Not financial advice; verify onchain before any transaction.</text>
+</svg>

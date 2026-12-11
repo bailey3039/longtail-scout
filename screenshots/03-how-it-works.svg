@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="180" viewBox="0 0 980 180">
+<style>.t{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;fill:#e6edf3} .h{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:16px;fill:#7ee787;font-weight:bold}</style>
+<rect width="980" height="180" rx="12" fill="#0d1117"/>
+<circle cx="24" cy="24" r="7" fill="#ff5f56"/><circle cx="48" cy="24" r="7" fill="#ffbd2e"/><circle cx="72" cy="24" r="7" fill="#27c93f"/>
+<text x="96" y="30" class="h">LongTail Scout — how it works</text>
+<text x="24" y="64" class="t">Solana token mint -&gt; CoinGecko onchain API (solana network)</text>
+<text x="24" y="86" class="t">  GET /onchain/networks/solana/tokens/{address}</text>
+<text x="24" y="108" class="t">Threshold rules -&gt; due-diligence memo with evidence figures</text>
+<text x="24" y="130" class="t">Read-only: never holds keys, never moves funds.</text>
+<text x="24" y="152" class="t">Demo video: https://www.youtube.com/watch?v=XW5SF7dVhB8</text>
+</svg>
